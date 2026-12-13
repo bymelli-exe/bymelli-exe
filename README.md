@@ -1,6 +1,6 @@
  <p align="center">
 
-  <img src="./Banner-upload.PNG" alt="bymelli.exe" width="100%">
+  <img src="./banner.PNG" alt="bymelli.exe" width="100%">
 
 </p>
 
