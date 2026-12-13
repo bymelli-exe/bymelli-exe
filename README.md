@@ -34,7 +34,7 @@ and share what I learn along the way.
 
 ### 🦜 Meet Ruby
 
-<img src="./Ruby.PNG" align="right" width="130" alt="Ruby">
+<img src="./ruby.PNG" align="right" width="130" alt="Ruby">
 
 **RUBY.EXE — CHARACTER PROFILE 001**
 
