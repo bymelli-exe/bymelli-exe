@@ -1,8 +1,7 @@
- <h1 align="center">✦ bymelli.exe ✦</h1>
+ <p align="center">
 
-<p align="center">
-  creative tech, inventions & finance<br>
-  Ruby takes all the credit 🦜
+  <img src="./Banner-upload.PNG" alt="bymelli.exe" width="100%">
+
 </p>
 
 ---
