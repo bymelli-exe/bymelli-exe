@@ -25,7 +25,12 @@ and share what I learn along the way.
 
 ### 🖥️ My tech stack
 
-`Python` `JavaScript` `HTML` `CSS` `SQL`
+![Python](https://img.shields.io/badge/Python-102F22?style=for-the-badge&logo=python&logoColor=D4AF37)
+![JavaScript](https://img.shields.io/badge/JavaScript-102F22?style=for-the-badge&logo=javascript&logoColor=D4AF37)
+![HTML](https://img.shields.io/badge/HTML5-102F22?style=for-the-badge&logo=html5&logoColor=D4AF37)
+![CSS](https://img.shields.io/badge/CSS3-102F22?style=for-the-badge&logo=css&logoColor=D4AF37)
+![SQL](https://img.shields.io/badge/SQL-102F22?style=for-the-badge&logo=postgresql&logoColor=D4AF37)
+
 
 ### 🦜 Meet Ruby
 
@@ -36,9 +41,12 @@ interrupting projects and taking all the credit.
 
 ### 🔗 Find us
 
-[Instagram](https://www.instagram.com/bymelli.exe/) ·
-[TikTok](https://www.tiktok.com/@bymelli.exe) ·
-[YouTube](https://www.youtube.com/@bymelliexe)
+[![Instagram](https://img.shields.io/badge/Instagram-102F22?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/bymelli.exe/)
+
+[![TikTok](https://img.shields.io/badge/TikTok-102F22?style=for-the-badge&logo=tiktok&logoColor=D4AF37)](https://www.tiktok.com/@bymelli.exe)
+
+[![YouTube](https://img.shields.io/badge/YouTube-102F22?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://www.youtube.com/@bymelliexe)
+
 
 ---
 
