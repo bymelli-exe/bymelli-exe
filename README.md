@@ -41,11 +41,12 @@ interrupting projects and taking all the credit.
 
 ### 🔗 Find us
 
-[![Instagram](https://img.shields.io/badge/Instagram-102F22?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/bymelli.exe/)
+<p>
+<a href="https://www.instagram.com/bymelli.exe/"><img src="https://img.shields.io/badge/Instagram-102F22?style=for-the-badge&logo=instagram&logoColor=D4AF37"></a>
+<a href="https://www.tiktok.com/@bymelli.exe"><img src="https://img.shields.io/badge/TikTok-102F22?style=for-the-badge&logo=tiktok&logoColor=D4AF37"></a>
+<a href="https://www.youtube.com/@bymelliexe"><img src="https://img.shields.io/badge/YouTube-102F22?style=for-the-badge&logo=youtube&logoColor=D4AF37"></a>
+</p>
 
-[![TikTok](https://img.shields.io/badge/TikTok-102F22?style=for-the-badge&logo=tiktok&logoColor=D4AF37)](https://www.tiktok.com/@bymelli.exe)
-
-[![YouTube](https://img.shields.io/badge/YouTube-102F22?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://www.youtube.com/@bymelliexe)
 
 
 ---
