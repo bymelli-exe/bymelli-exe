@@ -34,10 +34,29 @@ and share what I learn along the way.
 
 ### 🦜 Meet Ruby
 
+<img src="./ruby.png" align="right" width="130" alt="Ruby">
+
+**RUBY.EXE — CHARACTER PROFILE 001**
+
 Chief Chaos Officer of bymelli.exe.
 
-Specialized in stealing shiny objects,
-interrupting projects and taking all the credit.
+Specialized in stealing shiny objects, interrupting projects and taking all the credit.
+
+| Character stats | Level |
+|---|---|
+| Intelligence | 95% |
+| Curiosity | 100% |
+| Chaos | 100% |
+| Productivity | 5% |
+| Credit stealing | 100% |
+
+**Special ability:** Stealing shiny objects  
+**Weakness:** Gold jewelry  
+
+🟢 SYSTEM STATUS: UNSUPERVISED
+
+<br clear="all">
+
 
 ### 🔗 Find us
 
